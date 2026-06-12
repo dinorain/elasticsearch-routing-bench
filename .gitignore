@@ -1,0 +1,7 @@
+bin/
+*.exe
+*.linux
+*.mac
+.DS_Store
+reports/
+*.log
